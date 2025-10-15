@@ -1,0 +1,14 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore local XAMPP or log files
+*.log
+*.ini
+
+# Ignore sensitive files
+config.php
+
+# Ignore uploads and cache folders
+uploads/
+cache/
